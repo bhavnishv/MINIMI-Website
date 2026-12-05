@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MINIMI by Ishu — minimal, long-lasting and anti-tarnish jewellery made for your everyday moments.">
+  <title>MINIMI by Ishu | Minimal Jewellery, Made to Stay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A little dream. A beautiful new beginning.</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="MINIMI by Ishu home">
+      <span class="brand-name">MINIMI</span>
+      <span class="brand-by">BY ISHU</span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#story">Our Story</a>
+      <a href="#collection">Collection</a>
+      <a href="#promise">Our Promise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#collection">Explore pieces <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A NEW CHAPTER IN EVERYDAY ELEGANCE</p>
+        <h1>Little details.<br><em>Lasting beauty.</em></h1>
+        <p class="hero-description">Minimal jewellery, thoughtfully chosen to become a part of your everyday story.</p>
+        <a class="button button-dark" href="#collection">Discover the collection <span>↗</span></a>
+        <p class="hero-note">MINIMAL · TIMELESS · YOU</p>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="assets/logo miin.jpg" alt="Gold heart charm necklace from the MINIMI collection">
+        <div class="photo-caption"><span>THE EVERYDAY EDIT</span><span>01 / MINIMI</span></div>
+      </div>
+      <div class="hero-stamp">MADE<br>TO STAY</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker reveal">01 — THE STORY</div>
+      <div class="intro-content reveal">
+        <p class="eyebrow">WELCOME TO MINIMI</p>
+        <h2>Today, we begin a little dream and a <em>beautiful new journey.</em></h2>
+        <p>MINIMI is all about keeping things simple, elegant and timeless. Minimal jewellery made for your everyday moments.</p>
+        <p>Discover our collection of minimal, long-lasting and anti-tarnish jewellery, thoughtfully chosen for you to wear, love and keep for a long time.</p>
+        <span class="signature">With love, Ishu</span>
+      </div>
+      <div class="intro-side reveal">
+        <img src="assets/Buddy finl piv got wennsite.jpeg" alt="Delicate gold hair accessory">
+        <span>Beauty in the little things.</span>
+      </div>
+    </section>
+
+    <section class="collection section-pad" id="collection">
+      <div class="collection-heading reveal">
+        <div>
+          <div class="section-kicker">02 — FIND YOUR FAVOURITE</div>
+          <p class="eyebrow">THE MINIMI EDIT</p>
+          <h2>The <em>Collection</em></h2>
+        </div>
+        <p class="collection-subtitle">Pieces to style your everyday, and keep close for a long time.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all">All pieces <span>22</span></button>
+        <button class="filter" data-filter="bracelets">Bracelets</button>
+        <button class="filter" data-filter="necklaces">Necklaces</button>
+        <button class="filter" data-filter="hair">Hair accessories</button>
+        <button class="filter" data-filter="rings">Rings</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Product cards are created by script.js from the local PDF photographs. -->
+      </div>
+      <p class="collection-footnote">A closer look at the pieces in our first collection. For availability and details, message us on Instagram.</p>
+    </section>
+
+    <section class="quote-band" id="promise">
+      <div class="quote-inner reveal">
+        <p class="eyebrow">THE MINIMI PROMISE</p>
+        <h2>Less, but <em>lovelier.</em></h2>
+        <p>Thoughtful details. Easy elegance. Jewellery that feels like you.</p>
+        <div class="promise-points">
+          <span>01 &nbsp; Minimal design</span>
+          <span>02 &nbsp; Everyday elegance</span>
+          <span>03 &nbsp; Made to stay</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-pad">
+      <div class="closing-image reveal"><img src="assets/product-16.jpg" alt="Gold statement ring from the MINIMI collection"></div>
+      <div class="closing-copy reveal">
+        <div class="section-kicker">03 — COME ALONG</div>
+        <p class="eyebrow">THIS IS JUST THE BEGINNING</p>
+        <h2>Let's make something <em>beautiful together.</em></h2>
+        <p>We'd love for you to be a part of our journey. Your love, support and encouragement mean everything to us.</p>
+        <a class="button button-dark" href="https://www.instagram.com/minimibyishu/" target="_blank" rel="noopener">Follow our journey <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#top"><span class="brand-name">MINIMI</span><span class="brand-by">BY ISHU</span></a>
+      <p>Minimal jewellery, made to stay.</p>
+      <a class="instagram-link" href="https://www.instagram.com/minimibyishu/" target="_blank" rel="noopener">@minimibyishu ↗</a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> MINIMI by Ishu</span><a href="#top">Back to top ↑</a><span>Made with love.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
